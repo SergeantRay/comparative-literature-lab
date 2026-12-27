@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Comparative Literature Lab | English A HL</title>
+    <meta
+      name="description"
+      content="A detailed comparative essay revision workspace for Persepolis, Waiting for Godot, and Kitchen."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Study navigation">
+        <div class="brand">
+          <span class="brand-mark" id="brandIcon" aria-hidden="true"></span>
+          <div>
+            <strong>Comparative Lab</strong>
+            <span>English A: Literature HL</span>
+          </div>
+        </div>
+
+        <div class="sidebar-progress" aria-label="Paper 2 target">
+          <span>Paper 2</span>
+          <strong>Comparative essay on two texts</strong>
+        </div>
+
+        <nav class="primary-nav" id="primaryNav" aria-label="Books, comparison, and essay workspace"></nav>
+
+        <div class="sidebar-footer">
+          <button class="sidebar-action" id="printButton" type="button">
+            <span id="printIcon" aria-hidden="true"></span>
+            <span>Print revision notes</span>
+          </button>
+        </div>
+      </aside>
+
+      <main class="main-panel" id="mainPanel">
+        <header class="mobile-header">
+          <button class="brand compact" id="mobileHomeButton" type="button" aria-label="Open comparison hub">
+            <span class="brand-mark" id="mobileBrandIcon" aria-hidden="true"></span>
+            <div>
+              <strong>Comparative Lab</strong>
+              <span>English A HL</span>
+            </div>
+          </button>
+          <button class="icon-button" id="mobilePrintButton" type="button" aria-label="Print revision notes">
+            <span id="mobilePrintIcon" aria-hidden="true"></span>
+          </button>
+        </header>
+        <nav class="mobile-tabs" id="mobileNav" aria-label="Main views"></nav>
+        <div class="mobile-section-nav" id="mobileSectionNav" aria-label="On this page"></div>
+
+        <div id="view" class="view" aria-live="polite"></div>
+      </main>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
