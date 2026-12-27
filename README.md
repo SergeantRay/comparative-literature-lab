@@ -2,6 +2,8 @@
 
 Static revision site for IB English A: Literature HL Paper 2 preparation.
 
+Live site: https://sergeantray.github.io/comparative-literature-lab/
+
 The site contains:
 
 - Detailed text guides for *Persepolis*, *Waiting for Godot*, and *Kitchen*
