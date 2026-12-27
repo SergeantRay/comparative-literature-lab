@@ -167,7 +167,7 @@ const SAMPLE_DECODE = {
   question: "How and to what effect do two writers use ordinary objects to explore larger conflicts?",
   command: "Compare and analyse how effects are created",
   focus: "Ordinary objects and larger conflicts",
-  qualifier: "Use two works; explain effects",
+  qualifier: "Use two works, and explain effects",
   relation: "Similar function, different consequences"
 };
 
@@ -516,7 +516,7 @@ function renderCompareMap() {
       label: "Narrator",
       section: "techniques",
       compareSection: "technique-crosswalk",
-      values: ["Adult Marjane frames the child", "No narrator; dialogue and action", "Mikage's shaped first-person voice"]
+      values: ["Adult Marjane frames the child", "No narrator, so dialogue and action carry perspective", "Mikage's shaped first-person voice"]
     },
     {
       label: "Structure",
@@ -1023,7 +1023,7 @@ function renderCompare() {
       ${renderComparisonLenses()}
       ${renderTechniqueCrosswalk()}
       ${renderPairRoutes()}
-      <p class="source-note">Sources: class notes; LitCharts guides; ManageBac Paper 2 handouts; comparative study guide. Page references follow class editions where confirmed.</p>
+      <p class="source-note">Sources: class notes, LitCharts guides, ManageBac Paper 2 handouts, and the comparative study guide. Page references follow class editions where confirmed.</p>
     </div>
   `;
 }
@@ -1624,7 +1624,7 @@ function renderBook(bookId) {
       ${renderTechniques(book)}
       ${renderThemes(book)}
       ${renderCompareNext(book)}
-      <p class="source-note">Sources: class notes and study guides in the EA folder. Page references follow class editions where confirmed; chapter, act, and scene anchors remain edition-independent.</p>
+      <p class="source-note">Sources: class notes and study guides in the EA folder. Page references follow class editions where confirmed, and chapter, act, and scene anchors remain edition-independent.</p>
     </div>
   `;
 }
@@ -2451,7 +2451,7 @@ function renderPaper2() {
       ${renderPhrasebank()}
       ${renderQuestionBank()}
       ${renderChecklist()}
-      <p class="source-note">Sources: Paper 2 in-class planning sheet; ManageBac guides on question analysis, thesis writing, essay organisation, academic style, and the Academic Phrasebank.</p>
+      <p class="source-note">Sources: the Paper 2 in-class planning sheet and ManageBac guides on question analysis, thesis writing, essay organisation, academic style, and the Academic Phrasebank.</p>
     </div>
   `;
 }
